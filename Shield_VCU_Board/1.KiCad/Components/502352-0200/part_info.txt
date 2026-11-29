@@ -1,0 +1,9 @@
+Manufacturer=Molex
+PartNumber=502352-0200
+PartCategory=Connector
+PackageCategory=Other
+PinCount=2
+Version=1.1
+Released=2018-11-05 23:36:07
+Downloaded=2026-11-13 17:54:07
+3D=Y
