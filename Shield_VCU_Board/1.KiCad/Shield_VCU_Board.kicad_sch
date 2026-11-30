@@ -16975,6 +16975,12 @@
 		(uuid "3d443431-a72d-4ba6-ad6d-4f47299091f6")
 	)
 	(junction
+		(at 128.27 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "428c98ca-f9fb-454d-9a8e-ff4fe53a9bab")
+	)
+	(junction
 		(at 482.6 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -17275,6 +17281,12 @@
 		(uuid "a15786ae-6495-4460-bb6c-c0b7ba70e491")
 	)
 	(junction
+		(at 125.73 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2a32ecb-e74a-40a1-892e-751c83ca14ed")
+	)
+	(junction
 		(at 111.76 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -17347,12 +17359,6 @@
 		(uuid "b2fe4b09-a6d8-42b3-9de7-888a9cc28bb0")
 	)
 	(junction
-		(at 125.73 166.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b584008f-af88-4b0a-80f5-df962ec77f2e")
-	)
-	(junction
 		(at 232.41 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -17369,12 +17375,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "baa3ae3e-f298-47dd-be96-6c33e793acf6")
-	)
-	(junction
-		(at 128.27 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bbcef1be-f52f-4df6-baa9-af3de7260c2b")
 	)
 	(junction
 		(at 369.57 175.26)
@@ -17567,6 +17567,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db981a3f-13af-4df0-a39f-a1ea23618d5d")
+	)
+	(junction
+		(at 255.27 283.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de732fd4-7ce7-4268-b109-4e87eaf21d43")
 	)
 	(junction
 		(at 472.44 148.59)
@@ -18824,16 +18830,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 147.32) (xy 95.25 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "132061be-7a00-4844-ad26-cdb549d9e4a5")
-	)
-	(wire
-		(pts
 			(xy 491.49 161.29) (xy 483.87 161.29)
 		)
 		(stroke
@@ -19774,7 +19770,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 176.53) (xy 128.27 176.53)
+			(xy 105.41 181.61) (xy 128.27 181.61)
 		)
 		(stroke
 			(width 0)
@@ -19984,7 +19980,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 153.67) (xy 125.73 153.67)
+			(xy 104.14 153.67) (xy 125.73 153.67)
 		)
 		(stroke
 			(width 0)
@@ -20354,7 +20350,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 166.37) (xy 125.73 173.99)
+			(xy 125.73 166.37) (xy 125.73 179.07)
 		)
 		(stroke
 			(width 0)
@@ -21336,7 +21332,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 166.37) (xy 125.73 166.37)
+			(xy 105.41 166.37) (xy 125.73 166.37)
 		)
 		(stroke
 			(width 0)
@@ -21593,16 +21589,6 @@
 			(type default)
 		)
 		(uuid "6fc925f5-2405-434e-82c8-375f14b601e9")
-	)
-	(wire
-		(pts
-			(xy 91.44 147.32) (xy 95.25 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fe1eff0-ada8-44bb-9f3a-1d75f9c3571c")
 	)
 	(wire
 		(pts
@@ -21906,6 +21892,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 283.21) (xy 265.43 283.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a3d4809-94da-4dae-b63a-00b98511be35")
+	)
+	(wire
+		(pts
 			(xy 168.91 271.78) (xy 168.91 279.4)
 		)
 		(stroke
@@ -22166,7 +22162,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 168.91) (xy 128.27 176.53)
+			(xy 128.27 168.91) (xy 128.27 181.61)
 		)
 		(stroke
 			(width 0)
@@ -22346,7 +22342,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 129.54) (xy 97.79 129.54)
+			(xy 91.44 129.54) (xy 104.14 129.54)
 		)
 		(stroke
 			(width 0)
@@ -23436,7 +23432,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 149.86) (xy 97.79 153.67)
+			(xy 104.14 149.86) (xy 104.14 153.67)
 		)
 		(stroke
 			(width 0)
@@ -23576,7 +23572,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 129.54) (xy 91.44 147.32)
+			(xy 91.44 129.54) (xy 91.44 156.21)
 		)
 		(stroke
 			(width 0)
@@ -24106,7 +24102,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 283.21) (xy 265.43 283.21)
+			(xy 247.65 283.21) (xy 255.27 283.21)
 		)
 		(stroke
 			(width 0)
@@ -24136,7 +24132,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 173.99) (xy 125.73 173.99)
+			(xy 105.41 179.07) (xy 125.73 179.07)
 		)
 		(stroke
 			(width 0)
@@ -24576,7 +24572,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 168.91) (xy 128.27 168.91)
+			(xy 105.41 168.91) (xy 128.27 168.91)
 		)
 		(stroke
 			(width 0)
@@ -25486,7 +25482,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 156.21) (xy 125.73 156.21)
+			(xy 91.44 156.21) (xy 125.73 156.21)
 		)
 		(stroke
 			(width 0)
@@ -28480,6 +28476,16 @@
 		)
 		(uuid "21350ff3-1afc-48ce-94e0-69a7bf0eb615")
 	)
+	(label "R2D activation button"
+		(at 91.44 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "35bfe7a1-c171-41ac-a49d-d45505ec36e6")
+	)
 	(label "SDA"
 		(at 193.04 93.98 180)
 		(effects
@@ -28512,8 +28518,8 @@
 		)
 		(uuid "515840a0-b6c4-464d-a758-eb8b13f80fd9")
 	)
-	(label "N"
-		(at 119.38 166.37 0)
+	(label "CAN_L"
+		(at 113.03 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28620,8 +28626,8 @@
 		)
 		(uuid "9ec42f3a-6522-4717-9878-af68b27a8160")
 	)
-	(label "P"
-		(at 120.65 168.91 0)
+	(label "CAN_H"
+		(at 113.03 168.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -31052,7 +31058,7 @@
 	)
 	(symbol
 		(lib_id "502352-0200:502352-0200")
-		(at 97.79 129.54 270)
+		(at 104.14 129.54 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31062,7 +31068,7 @@
 		(dnp no)
 		(uuid "02e580c4-5cde-4929-8a42-926205ac0308")
 		(property "Reference" "J17"
-			(at 93.98 139.7 0)
+			(at 100.33 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31072,7 +31078,7 @@
 			)
 		)
 		(property "Value" "502352-0200"
-			(at 102.87 139.7 0)
+			(at 109.22 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31082,7 +31088,7 @@
 			)
 		)
 		(property "Footprint" "502352-0200:CONN_SD-502352-001_02_MOL"
-			(at 2.87 146.05 0)
+			(at 9.22 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31094,7 +31100,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/5023520200_sd.pdf"
-			(at -97.13 146.05 0)
+			(at -90.78 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31106,7 +31112,7 @@
 			)
 		)
 		(property "Description" "Molex DURACLIK 502352, 2mm Pitch, 2 Way, 1 Row, Right Angle PCB Header, Surface Mount"
-			(at 97.79 129.54 0)
+			(at 104.14 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31117,7 +31123,7 @@
 			)
 		)
 		(property "Height" ""
-			(at -297.13 146.05 0)
+			(at -290.78 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31129,7 +31135,7 @@
 			)
 		)
 		(property "Mouser Part Number" "538-502352-0200"
-			(at -397.13 146.05 0)
+			(at -390.78 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31141,7 +31147,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Molex/502352-0200?qs=cPOO8qjhL6OPJnOOkJoW%252Bw%3D%3D"
-			(at -497.13 146.05 0)
+			(at -490.78 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31153,7 +31159,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Molex"
-			(at -597.13 146.05 0)
+			(at -590.78 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31165,7 +31171,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "502352-0200"
-			(at -697.13 146.05 0)
+			(at -690.78 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33312,6 +33318,85 @@
 			(project "Shield_VCU_Board"
 				(path "/4a8cb20d-5f30-4163-a2c8-18e2deeb65d3"
 					(reference "L2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 255.27 283.21 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18c3b8ca-3f78-43c8-970e-114560c451eb")
+		(property "Reference" "BL_PWM1"
+			(at 260.35 289.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BL_PWM"
+			(at 259.08 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded"
+			(at 250.19 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 255.27 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d781cac9-80e0-4a44-bcf5-9a857b66bbd7")
+		)
+		(instances
+			(project "Shield_VCU_Board"
+				(path "/4a8cb20d-5f30-4163-a2c8-18e2deeb65d3"
+					(reference "BL_PWM1")
 					(unit 1)
 				)
 			)
@@ -37303,6 +37388,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 57.15 330.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a4e580c-fc0c-4ffd-a996-8e6fe02b9378")
+		(property "Reference" "D5"
+			(at 55.5625 323.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 55.5625 326.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_01005_0402Metric"
+			(at 57.15 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 57.15 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 57.15 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0f2ba16-18f0-4321-8c96-0526507de2fa")
+		)
+		(pin "2"
+			(uuid "df86e794-cf6e-43d9-b91c-8e9345bc47a1")
+		)
+		(instances
+			(project "Shield_VCU_Board"
+				(path "/4a8cb20d-5f30-4163-a2c8-18e2deeb65d3"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "HDSP-7803_EVR_1")
 		(lib_id "A_GHST_Lib:HDSP-7803_EVR")
 		(at 332.74 97.79 0)
@@ -39548,7 +39724,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 106.68 176.53 180)
+		(at 100.33 181.61 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39558,7 +39734,7 @@
 		(dnp no)
 		(uuid "721b9ace-4bf4-4b7f-a300-603827fe84a5")
 		(property "Reference" "J16"
-			(at 110.998 172.72 0)
+			(at 104.648 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39569,7 +39745,7 @@
 			)
 		)
 		(property "Value" "CAN_IN"
-			(at 99.06 175.26 0)
+			(at 92.71 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39580,7 +39756,7 @@
 			)
 		)
 		(property "Footprint" "560020-0220:5600200220"
-			(at 106.68 176.53 0)
+			(at 100.33 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39591,7 +39767,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 176.53 0)
+			(at 100.33 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39602,7 +39778,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 106.68 176.53 0)
+			(at 100.33 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44211,7 +44387,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 106.68 168.91 180)
+		(at 100.33 168.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -44221,7 +44397,7 @@
 		(dnp no)
 		(uuid "b743d816-b0f5-47a8-b188-5f5ccab46368")
 		(property "Reference" "J14"
-			(at 110.49 165.1 0)
+			(at 104.14 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44232,7 +44408,7 @@
 			)
 		)
 		(property "Value" "CAN_OUT"
-			(at 97.79 167.64 0)
+			(at 91.44 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44243,7 +44419,7 @@
 			)
 		)
 		(property "Footprint" "560020-0220:5600200220"
-			(at 106.68 168.91 0)
+			(at 100.33 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44254,7 +44430,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 168.91 0)
+			(at 100.33 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44265,7 +44441,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 106.68 168.91 0)
+			(at 100.33 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45332,7 +45508,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 401.32 106.68 0)
 			(hide yes)
 			(show_name no)
